@@ -12,14 +12,14 @@ const FieldMap = dynamic(() => import('@/components/canvas/FieldMap'), {
 export default function Hero() {
   return (
     <section style={{ minHeight: '100vh', position: 'relative', overflow: 'hidden' }}>
-      
+
       {/* LAYER 0 — FieldMap Background */}
       <div style={{ position: 'absolute', inset: 0, zIndex: 0 }}>
         <FieldMap />
       </div>
 
       {/* LAYER 1 — Gradient Overlays */}
-      <div 
+      <div
         style={{
           position: 'absolute',
           inset: 0,
@@ -28,7 +28,7 @@ export default function Hero() {
           background: 'linear-gradient(to right, rgba(5,3,20,0.9) 0%, rgba(5,3,20,0.5) 50%, rgba(5,3,20,0.7) 100%)'
         }}
       />
-      <div 
+      <div
         style={{
           position: 'absolute',
           bottom: 0,
@@ -63,16 +63,16 @@ export default function Hero() {
             }
           }
         `}</style>
-        
+
         {/* LEFT COLUMN */}
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 28 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
           style={{ flex: '1 1 min(100%, 320px)', display: 'flex', flexDirection: 'column' }}
         >
           {/* Eyebrow */}
-          <div 
+          <div
             style={{
               fontFamily: 'var(--font-display)',
               fontWeight: 500,
@@ -83,11 +83,11 @@ export default function Hero() {
               marginBottom: '20px'
             }}
           >
-            AXOTRIX SYSTEMS · PRECISION AGRICULTURE
+            AXOTRIX SYSTEMS · CONNECTED HARDWARE & EDGE
           </div>
 
           {/* H1 */}
-          <h1 
+          <h1
             style={{
               fontFamily: 'var(--font-display)',
               fontWeight: 800,
@@ -98,11 +98,11 @@ export default function Hero() {
               whiteSpace: 'pre-line'
             }}
           >
-            {'The Farm That\nNever Sleeps.'}
+            {'Connected Infrastructure.\nReal-Time Intelligence.'}
           </h1>
 
           {/* Sub */}
-          <p 
+          <p
             style={{
               fontFamily: 'var(--font-display)',
               fontWeight: 400,
@@ -113,14 +113,13 @@ export default function Hero() {
               marginTop: '18px'
             }}
           >
-            IoT sensors, AI crop analytics, and real-time livestock monitoring — giving Pakistan's farms the intelligence they deserve.
+            From custom edge sensor hardware to real-time cloud analytics — we engineer reliable IoT systems for industrial, commercial, and agricultural operations.
           </p>
-
-
 
           {/* CTA row */}
           <div style={{ marginTop: '28px', display: 'flex', gap: '16px', alignItems: 'center', flexWrap: 'wrap' }}>
-            <button
+            <a
+              href="#farm"
               style={{
                 fontFamily: 'var(--font-display)',
                 fontWeight: 700,
@@ -134,6 +133,7 @@ export default function Hero() {
                 border: 'none',
                 boxShadow: '0 0 30px rgba(32,201,151,0.4)',
                 cursor: 'pointer',
+                textDecoration: 'none',
                 transition: 'all 0.2s ease',
               }}
               onMouseEnter={(e) => {
@@ -145,10 +145,11 @@ export default function Hero() {
                 e.currentTarget.style.transform = 'translateY(0)';
               }}
             >
-              Connect Your Farm
-            </button>
-            
-            <button
+              Live Telemetry Demo
+            </a>
+
+            <a
+              href="mailto:io@axotrix.io"
               style={{
                 fontFamily: 'var(--font-display)',
                 fontWeight: 600,
@@ -158,6 +159,7 @@ export default function Hero() {
                 color: 'rgba(255,255,255,0.4)',
                 border: 'none',
                 cursor: 'pointer',
+                textDecoration: 'none',
                 transition: 'color 0.2s ease',
               }}
               onMouseEnter={(e) => {
@@ -167,8 +169,8 @@ export default function Hero() {
                 e.currentTarget.style.color = 'rgba(255,255,255,0.4)';
               }}
             >
-              View Field Reports →
-            </button>
+              Contact Hardware Team →
+            </a>
           </div>
 
 
@@ -176,7 +178,7 @@ export default function Hero() {
         </motion.div>
 
         {/* RIGHT COLUMN */}
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 28 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
@@ -184,8 +186,8 @@ export default function Hero() {
           id="farm"
         >
           <FarmWidget />
-          
-          <div 
+
+          <div
             style={{
               marginTop: '10px',
               textAlign: 'center',
@@ -203,7 +205,7 @@ export default function Hero() {
       </div>
 
       {/* SCROLL HINT */}
-      <div 
+      <div
         style={{
           position: 'absolute',
           bottom: '24px',

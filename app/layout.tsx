@@ -5,13 +5,13 @@ import './globals.css';
 const jakarta = Plus_Jakarta_Sans({ 
   subsets: ['latin'],
   weight: ['300', '400', '500', '600', '700', '800'],
-  variable: '--font-jakarta',
+  variable: '--font-display',
   display: 'swap',
 });
 
 export const metadata: Metadata = {
-  title: 'Axotrix Systems — Precision Agriculture & Field Intelligence',
-  description: 'Smart hardware integration, real-time telemetry, and embedded solutions for modern farming.',
+  title: 'Axotrix Systems — Connected Infrastructure & Edge Intelligence',
+  description: 'Industrial IoT, smart infrastructure, environmental sensing, and hardware telemetry systems engineered for enterprise.',
 };
 
 export default function RootLayout({
@@ -21,7 +21,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={jakarta.variable}>
-      <body className="loaded" style={{ fontFamily: 'var(--font-jakarta, sans-serif)' }}>
+      <body className="loaded" style={{ fontFamily: 'var(--font-display, sans-serif)' }}>
         <div className="aurora-bg" />
         <div className="aurora-overlay" />
         
